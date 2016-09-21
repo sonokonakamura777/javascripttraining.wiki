@@ -2,8 +2,10 @@
 
 ## Rapid Environment Editor
 * GUI for PATH settings
+
 ## ConEmu
 * Command line emulator
+
 ## http-server
 
 # Dev Env Javascript
