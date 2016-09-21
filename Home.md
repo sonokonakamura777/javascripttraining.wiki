@@ -1,17 +1,15 @@
-# Dev Env
---------------- Common ------------------------
+# Dev Env Common
 
 ## Rapid Environment Editor
 * GUI for PATH settings
 ## ConEmu
 * Command line emulator
 
---------------- Javascript ----------------------
-## node.js
+# Dev Env Javascript
 
 ## Nodist
 
-## npm(package manager)
+## npm(node package manager)
 
 ## Atom
 ### packages (File>Setting>Install)
@@ -27,7 +25,3 @@
 * vue-autocomplete
 
 ## Vue.js (flamework)
-
-
-
-
