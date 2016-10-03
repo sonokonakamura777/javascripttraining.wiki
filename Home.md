@@ -27,4 +27,7 @@
 * split-diff
 * vue-autocomplete
 
+
 ## Vue.js (flamework)
+## git
+git config --global core.autocrlf input
