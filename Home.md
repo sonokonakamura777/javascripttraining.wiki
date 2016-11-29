@@ -14,6 +14,9 @@
 
 ## npm(node package manager)
 
+## chocolatey(windows package manager)
+* jq - sed for json data
+
 ## Atom
 ### packages (File>Setting>Install)
 * atom-ternjs
