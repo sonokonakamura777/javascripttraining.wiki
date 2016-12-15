@@ -4,6 +4,7 @@
 * router-linkにかぎらずcomponentではnatvieファンクションはnatvieを付けないとだめ。
 `@focus.native="something= true"`
 * DOMがupdateされるとFocusはずれる？
+* Use `this.$nextTick(function() {};);` to callback after DOM update
 
 メモ
 
