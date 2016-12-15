@@ -12,17 +12,14 @@
 * For languages that require an IME (Chinese, Japanese, Korean etc.), you’ll notice that v-model doesn’t get updated during IME composition. If you want to cater for these updates as well, use input event instead.
 
 
-
-
-
 * v-html: raw html.
 * v-once: one-time interpolation.
 `render text only once<span v-once>This will never change: </span>`
 * v-bind: one-way binding, a boolean attribute is removed if its value is falsy.
-<img v-bind:src="imageSrc">. The shorthand is <img :src="imageSrc">.
+<img v-bind:src="imageSrc">. `The shorthand is <img :src="imageSrc">`
 * v-if: conditional binding, the node is removed if its value is falsy.
 * v-for: loop binding
-* v-on: attaching event listner. shorthand
+* v-on: attaching event listner
 `@click is the shorthand for v-on:click`
 * v-model: two-way
 
