@@ -13,6 +13,7 @@
 ## Nodist
 
 ## npm(node package manager)
+## yarn(node package manager - faster)
 
 ## chocolatey(windows package manager)
 * jq - sed for json data
