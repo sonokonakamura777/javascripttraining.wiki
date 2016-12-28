@@ -14,6 +14,7 @@
 
 ## npm(node package manager)
 ## yarn(node package manager - faster)
+npm install -g yarn
 
 ## chocolatey(windows package manager)
 * jq - sed for json data
