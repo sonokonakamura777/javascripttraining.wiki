@@ -14,8 +14,10 @@
 
 ## npm(node package manager)
 ## yarn(node package manager - faster)
+* インストール (パス通す）
 npm install -g yarn
-
+choco install yarn
+* npmとyarnのGlobalフォルダーは違うのでGlobalはnpmに統一すると良い。
 ## chocolatey(windows package manager)
 * jq - sed for json data
 
